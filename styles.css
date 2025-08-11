@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Navegação */
+.navegacao {
+  background-color: #222;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #00c3ff;
+}
+
+.toggle-modo {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Cabeçalho */
+.cabecalho {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(to right, #0077b6, #00b4d8);
+  color: white;
+}
+
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+/* Sobre */
+.sobre {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: #fff;
+}
+
+/* Projetos */
+.projetos {
+  padding: 4rem 2rem;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+.projetos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.projeto {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.projeto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.projeto:hover {
+  transform: scale(1.03);
+}
+
+/* Contacto */
+.contacto {
+  padding: 4rem 2rem;
+  background-color: #fff;
+  text-align: center;
+}
+
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  gap: 1rem;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.formulario-contacto button {
+  padding: 1rem;
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.formulario-contacto button:hover {
+  background-color: #0096c7;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #222;
+  color: white;
+  margin-top: 2rem;
+}
+
+/* Modo escuro */
+body.dark {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+body.dark .navegacao {
+  background-color: #1f1f1f;
+}
+
+body.dark .menu a {
+  color: #f5f5f5;
+}
+
+body.dark .menu a:hover {
+  color: #00c3ff;
+}
+
+body.dark .cabecalho {
+  background: linear-gradient(to right, #003049, #1d3557);
+  color: #f5f5f5;
+}
+
+body.dark .sobre,
+body.dark .contacto {
+  background-color: #1e1e1e;
+  color: #ccc;
+}
+
+body.dark .projetos {
+  background-color: #2c2c2c;
+}
+
+body.dark .projeto {
+  background-color: #333;
+}
+
+body.dark .formulario-contacto input,
+body.dark .formulario-contacto textarea {
+  background-color: #2b2b2b;
+  color: #f5f5f5;
+  border: 1px solid #444;
+}
+
+body.dark .formulario-contacto button {
+  background-color: #0077b6;
+}
+
+body.dark footer {
+  background-color: #1f1f1f;
+  color: #ccc;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+}
